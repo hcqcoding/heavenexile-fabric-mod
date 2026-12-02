@@ -1,0 +1,18 @@
+{
+  "item.heavenexile.yellowpaper": "黄纸",
+  "filled_map.heavenexile.sanqinggong": "传承之地地图",
+  "item.heavenexile.wuleifu": "五雷符",
+  "item.heavenexile.shenxingfu": "神行符",
+  "item.heavenexile.gaiyinwuleifu": "盖印五雷符",
+  "item.heavenexile.gaiyinshenxingfu": "盖印神行符",
+  "item.heavenexile.yangpingzhidugongyin": "阳平治都功印",
+  "block.heavenexile.fatai": "法台",
+  "item.heavenexile.zhanyaojian": "斩妖剑",
+  "death.attack.heavenexile.wuleifu": "%1$s 被五雷符击中",
+  "death.attack.heavenexile.wuleifu.player": "%1$s 被 %2$s 的五雷符击中",
+  "death.attack.heavenexile.zhanyaojian_lightning": "%1$s 被斩妖剑的雷电击中",
+  "death.attack.heavenexile.zhanyaojian_lightning.player": "%1$s 被 %2$s 的斩妖剑雷电击中",
+  "death.attack.heavenexile.zhanyaojian_bonus": "%1$s 被斩妖剑击败",
+  "death.attack.heavenexile.zhanyaojian_bonus.player": "%1$s 被 %2$s 的斩妖剑击败",
+  "itemGroup.heavenexile.main": "不在仙界"
+}
